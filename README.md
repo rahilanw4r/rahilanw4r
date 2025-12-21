@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Rahil Anwar
+e# 👋 Hi, I'm Rahil Anwar
 
 ## 🚀 Full Stack Developer | Telegram Bot Builder | Chrome Extension Developer
 
@@ -59,3 +59,11 @@ Welcome to my GitHub! I'm a passionate developer building innovative solutions w
 ## 🎯 Current Focus
 *Always learning, always building! 🚀
 *
+
+---
+
+## 📫 Let's Connect
+
+📋 **LinkedIn** - [linkedin.com/in/rahilanw4r](https://linkedin.com/in/rahilanw4r)
+🐦 **X (Twitter)** - [@rahilanw4r](https://twitter.com/rahilanw4r)
+📊 **GitHub Stats** - [Check my repositories](https://github.com/rahilanw4r?tab=repositories)
