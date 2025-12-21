@@ -2,7 +2,7 @@
 
 ## 🚀 Full Stack Developer | Telegram Bot Builder | Chrome Extension Developer
 
-Welcome to my GitHub! I'm a passionate developer 🇮🇳 building innovative solutions with modern web technologies and automation tools.
+Welcome to my GitHub! I'm a passionate developer building innovative solutions with modern web technologies and automation tools.
 
 ---
 
@@ -15,25 +15,42 @@ Welcome to my GitHub! I'm a passionate developer 🇮🇳 building innovative so
 
 ---
 
-## 🛠 Tech Stack
+## \U0001F6E0 Tech Stack
 
-### 📋 Frontend Engineering
-*   **Core**: HTML5, Semantic Markup, CSS3 (Flexbox, Grid, Animations)
-*   **JavaScript**: ES6+, Vanilla JS, DOM Manipulation
-*   **Game Dev**: HTML5 Canvas API, RequestAnimationFrame, Physics Logic (NEO-TYPE)
-*   **Design**: Mobile-First Responsive Design, CSS Variables, Glassmorphism UI
+### \U0001F4AB Frontend Engineering
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 🚀 Backend & Automation
-*   **Node.js**: Server-side scripting, Package Management (npm/npx), Build Tools (Vite)
-*   **Python**: Scripting, Data Processing, Computer Vision (OpenCV), Automation
-*   **Chrome Extensions**: `chrome.runtime`, `chrome.scripting`, Manifest V3, Content Scripts
-*   **Bots**: Telegram Bot API, Event Handling, Python-based Logic
+- **Core**: HTML5 semantic markup, CSS3 with Flexbox, Grid, and modern animations
+- **JavaScript**: ES6+ features, vanilla JS, advanced DOM manipulation
+- **Game Dev**: HTML5 Canvas API, requestAnimationFrame, custom physics logic (NEO-TYPE style)
+- **Design**: Mobile-first responsive layouts, CSS variables, Glassmorphism UI effects
 
-### ⚙️ Tools & Platforms
-*   **Version Control**: Git, GitHub Actions & Workflows
-*   **IDE**: Visual Studio Code (Extensions, Debugging, Snippets)
-*   **Environment**: Windows (PowerShell), WSL (Linux/Bash)
-*   **AI & Logic**: Local Intelligence Engines, Regex-based NLP, Heuristic Algorithms
+### \U0001F680 Backend & Automation
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
+![Google Chrome](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
+
+- **Node.js**: Server-side scripting, npm/npx package management, build tools like Vite
+- **Python**: Advanced scripting, data processing, computer vision with OpenCV, automation workflows
+- **Chrome Extensions**: Manifest V3 architecture, chrome.runtime & chrome.scripting APIs, content scripts
+- **Bots**: Telegram Bot API integration, event-driven handling, Python/Node hybrid logic
+
+### \U00002699 Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+- **Version Control**: Git mastery, GitHub Actions for CI/CD workflows
+- **IDE**: Visual Studio Code with custom extensions, debugging, and snippets
+- **Environment**: Windows PowerShell, WSL for Linux/Bash proficiency
+- **AI & Logic**: Local intelligence engines, regex-based NLP, heuristic algorithms
 
 ---
 
