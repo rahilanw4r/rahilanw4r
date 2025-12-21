@@ -64,6 +64,31 @@ Welcome to my GitHub! I'm a passionate developer building innovative solutions w
 
 ## 📫 Let's Connect
 
-📋 **LinkedIn** - [linkedin.com/in/rahilanw4r](https://linkedin.com/in/rahilanw4r)
-🐦 **X (Twitter)** - [@rahilanw4r](https://twitter.com/rahilanw4r)
-📊 **GitHub Stats** - [Check my repositories](https://github.com/rahilanw4r?tab=repositories)
+Open to collaborations, opportunities, or discussions on automation, Telegram bots, Chrome extensions, and modern web development.
+
+- **LinkedIn**: [linkedin.com/in/rahilanw4r](https://www.linkedin.com/in/rahilanw4r)
+- **X**: [@rahilanw4r](https://x.com/rahilanw4r)
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+  <!-- Your exact dark theme card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=rahilanw4r&theme=dark&show_icons=true" alt="Rahil's GitHub Stats" height="180" />
+  
+  <br/><br/>
+  
+  <!-- Streak for consistency proof -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rahilanw4r&theme=dark" alt="Rahil's Contribution Streak" height="180" />
+  
+  <br/><br/>
+  
+  <!-- Top languages to highlight JS/Node/Python dominance -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahilanw4r&layout=compact&theme=dark" alt="Top Languages" height="180" />
+
+  <br/><br/>
+  
+  <!-- Subtle visitor badge for traction flex -->
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rahilanw4r.rahilanw4r&format=true" alt="Profile Views" />
+
+</div>
