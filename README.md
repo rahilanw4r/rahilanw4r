@@ -46,12 +46,9 @@ My work includes web applications, Telegram bots, and browser extensions designe
 ---
 
 ## Contact
-
-- LinkedIn: https://www.linkedin.com/in/rahilanw4r  
-- X: https://x.com/rahilanw4r  
-
----
+- LinkedIn: [linkedin.com/in/rahilanw4r](https://www.linkedin.com/in/rahilanw4r)
+- X: [@rahilanw4r](https://x.com/rahilanw4r)
 
 ## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahilanw4r&show_icons=true&hide_title=true)
+  <img src="https://github-readme-stats.vercel.app/api?username=rahilanw4r&show_icons=true&hide_title=true&theme=tokyonight" alt="Rahil's GitHub Stats" />
+</div>
