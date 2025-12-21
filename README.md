@@ -18,21 +18,24 @@ Welcome to my GitHub! I'm a passionate developer 🇮🇳 building innovative so
 ## 🛠️ Tech Stack
 
 ### Frontend
-- **HTML5, CSS3** - Semantic markup & modern styling
-- **JavaScript** - Core web development language
-- **Responsive Design** - Mobile-first approach
+- 🟠 **HTML5** - Semantic markup & modern styling
+- 🎨 **CSS3** - Responsive design & styling
+- 🟨 **JavaScript** - Core web development language
+- 📱 **Responsive Design** - Mobile-first approach
 
 ### Backend & Automation
-- **Node.js** - JavaScript runtime for backend
+- 🟢 **Node.js** - JavaScript runtime for backend
+- 🐍 **Python** - For automation and scripting
+- 🤖 **Telegram Bot API** - Bot development framework
+- 🔌 **Chrome Extensions API** - Browser extension development* - JavaScript runtime for backend
 - **Python** - For automation and scripting
 - **Telegram Bot API** - Bot development framework
 - **Chrome Extensions API** - Browser extension development
 
 ### Tools & Platforms
-- **Git & GitHub** - Version control
-- **VS Code** - Primary development editor
-- **Command Line** - Linux/Windows terminal proficiency
-
+- 🔀 **Git & GitHub** - Version control
+- 📝 **VS Code** - Primary development editor
+- 💻 **Command Line** - Linux/Windows terminal proficiency
 ---
 
 ## 🎯 Current Focus
