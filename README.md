@@ -2,7 +2,7 @@
 
 ## 🚀 Full Stack Developer | Telegram Bot Builder | Chrome Extension Developer
 
-Welcome to my GitHub! I'm a passionate developer from **Bhopal, India** 🇮🇳 building innovative solutions with modern web technologies and automation tools.
+Welcome to my GitHub! I'm a passionate developer 🇮🇳 building innovative solutions with modern web technologies and automation tools.
 
 ---
 
@@ -47,8 +47,6 @@ Welcome to my GitHub! I'm a passionate developer from **Bhopal, India** 🇮🇳
 
 - 💼 **LinkedIn** - [linkedin.com/in/rahilanw4r](https://linkedin.com/in/rahilanw4r)
 - 🐦 **X (Twitter)** - [@rahilanw4r](https://x.com/rahilanw4r)
-- 📍 **Location** - Bhopal, India (IST)
-
 ---
 
 ## 📊 GitHub Stats
