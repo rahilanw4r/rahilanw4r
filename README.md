@@ -49,6 +49,6 @@ My work includes web applications, Telegram bots, and browser extensions designe
 - LinkedIn: [linkedin.com/in/rahilanw4r](https://www.linkedin.com/in/rahilanw4r)
 - X: [@rahilanw4r](https://x.com/rahilanw4r)
 
-## GitHub Activity
-  <img src="https://github-readme-stats.vercel.app/api?username=rahilanw4r&show_icons=true&hide_title=true&theme=tokyonight" alt="Rahil's GitHub Stats" />
+## Hakatime Activity
+  <img src="[https://github-readme-stats.vercel.app/api?username=rahilanw4r&show_icons=true&hide_title=true&theme=tokyonight](https://github-readme-stats.hackclub.dev/api/wakatime?username=25931&api_domain=hackatime.hackclub.com&&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&theme=dark)" alt="Rahil's Hakatime Stats" />
 </div>
