@@ -50,5 +50,5 @@ My work includes web applications, Telegram bots, and browser extensions designe
 - X: [@rahilanw4r](https://x.com/rahilanw4r)
 
 ## Hakatime Activity
-  <img src="[https://github-readme-stats.vercel.app/api?username=rahilanw4r&show_icons=true&hide_title=true&theme=tokyonight](https://github-readme-stats.hackclub.dev/api/wakatime?username=25931&api_domain=hackatime.hackclub.com&&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&theme=dark)" alt="Rahil's Hakatime Stats" />
+  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=25931&api_domain=hackatime.hackclub.com&&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&theme=dark" alt="Rahil's Hakatime Stats"/>
 </div>
