@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Rahil Anwar 👋
+# Hi, I'm Rahil Anwar
 
 ### Full Stack Web Developer · Telegram Bot Builder · Chrome Extension Developer
 
@@ -14,15 +14,15 @@ I build practical, automation-focused tools: web apps, Telegram bots and browser
 
 ---
 
-## 🛠️ What I Work On
+## What I Work On
 
-- 🌐 **Web applications** with responsive, production-ready UI
-- 🤖 **Telegram bots** for automation, moderation and utilities
-- 🧩 **Chrome extensions** (Manifest V3) that streamline repetitive workflows
+- **Web applications** with responsive, production-ready UI
+- **Telegram bots** for automation, moderation and utilities
+- **Chrome extensions** (Manifest V3) that streamline repetitive workflows
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 <details open>
 <summary><b>Frontend</b></summary>
@@ -50,22 +50,35 @@ Node.js and Python for scripting and automation, event-driven Telegram bots, and
 </details>
 
 <details open>
-<summary><b>Tools</b></summary>
+<summary><b>Tools & Environment</b></summary>
 <br>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-000000?style=for-the-badge&logo=Windows&logoColor=white)
+![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white)
 
 </details>
 
 ---
 
-## 🤝 Let's Connect
+## GitHub Stats
+
+<div align="center">
+
+<img height="170" alt="Rahil's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rahilanw4r&show_icons=true&theme=github_dark&hide_border=true" />
+<img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahilanw4r&layout=compact&theme=github_dark&hide_border=true" />
+
+<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=rahilanw4r&theme=github-dark&hide_border=true" />
+
+</div>
+
+---
+
+## Let's Connect
 
 Open to collaborations on bots, extensions and web tools.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/rahilanw4r)
-- 🐦 [X (Twitter)](https://x.com/rahilanw4r)
-- 📂 [All my repositories](https://github.com/rahilanw4r?tab=repositories)
+- [LinkedIn](https://www.linkedin.com/in/rahilanw4r)
+- [X (Twitter)](https://x.com/rahilanw4r)
+- [All my repositories](https://github.com/rahilanw4r?tab=repositories)
