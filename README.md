@@ -1,86 +1,90 @@
 <div align="center">
 
-# Hi, I'm Rahil Anwar
+<img src="assets/banner.svg" width="100%" alt="Rahil Anwar: Android developer and builder of privacy-minded tools" />
 
-### Android Developer · Telegram Bot Builder · Developer Tools
+<p>
+<a href="https://www.linkedin.com/in/rahilanw4r"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/rahilanw4r"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://t.me/RahilAnw4r"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://buymeacoffee.com/rahilanwar"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-E8A800?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy Me a Coffee" /></a>
+</p>
 
-I build practical, privacy-minded apps and tools: Android apps, Telegram bots and developer utilities.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rahilanw4r-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahilanw4r)
-[![X](https://img.shields.io/badge/X-@rahilanw4r-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/rahilanw4r)
-[![GitHub followers](https://img.shields.io/github/followers/rahilanw4r?style=for-the-badge&logo=github&label=Followers)](https://github.com/rahilanw4r?tab=followers)
+<a href="https://github.com/rahilanw4r?tab=followers"><img src="https://img.shields.io/github/followers/rahilanw4r?style=flat-square&logo=github&label=Followers" alt="GitHub followers" /></a>
 
 </div>
 
----
+## 👋 About me
 
-## Featured Projects
+I'm Rahil, a developer from India. I publish Android apps under **BootScreen Labs**, and build Telegram bots and developer tools.
+
+- 📱 **Focus:** Android apps with Kotlin, Jetpack Compose and Flutter
+- 🔒 **I care about:** privacy, offline-first design and clean interfaces
+- 🛠️ **Building now:** [Momo](https://github.com/rahilanw4r/momo), an open-source AI agent for Android
+- 🤝 **Open to:** collaborations on Android apps, bots and developer tools
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🕌 Hidaya</h3>
+<p>A calm, offline-first Islamic worship companion: prayer times, adhan, Quran and more. No account, no tracking.</p>
+<p><sub>Kotlin · Jetpack Compose</sub></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.bootscreen.hidaya"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Hidaya on Google Play" /></a> <a href="https://github.com/rahilanw4r/hidaya/releases/latest"><img src="https://img.shields.io/badge/Download-2E9E6B?style=flat-square&logo=android&logoColor=white" alt="Download 🕌 Hidaya" /></a> <a href="https://github.com/rahilanw4r/hidaya"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="🕌 Hidaya source code" /></a> <a href="https://github.com/rahilanw4r/hidaya/stargazers"><img src="https://img.shields.io/github/stars/rahilanw4r/hidaya?style=flat-square&color=E0B861" alt="🕌 Hidaya stars" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>☁️ CloudFiles</h3>
+<p>A file manager that encrypts your files on the phone and stores them in your own private Telegram channel.</p>
+<p><sub>Flutter · XChaCha20-Poly1305</sub></p>
+<p><a href="https://github.com/rahilanw4r/cloudfiles/releases/latest"><img src="https://img.shields.io/badge/Download-2E9E6B?style=flat-square&logo=android&logoColor=white" alt="Download ☁️ CloudFiles" /></a> <a href="https://github.com/rahilanw4r/cloudfiles"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="☁️ CloudFiles source code" /></a> <a href="https://github.com/rahilanw4r/cloudfiles/stargazers"><img src="https://img.shields.io/github/stars/rahilanw4r/cloudfiles?style=flat-square&color=E0B861" alt="☁️ CloudFiles stars" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>💻 Pocket IDE</h3>
+<p>A development environment on Android: Linux userspace, terminal, Git, local previews and AI coding agents.</p>
+<p><sub>Kotlin · PRoot Linux</sub></p>
+<p><a href="https://github.com/rahilanw4r/pocket-ide/releases/latest"><img src="https://img.shields.io/badge/Download-2E9E6B?style=flat-square&logo=android&logoColor=white" alt="Download 💻 Pocket IDE" /></a> <a href="https://github.com/rahilanw4r/pocket-ide"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="💻 Pocket IDE source code" /></a> <a href="https://github.com/rahilanw4r/pocket-ide/stargazers"><img src="https://img.shields.io/github/stars/rahilanw4r/pocket-ide?style=flat-square&color=E0B861" alt="💻 Pocket IDE stars" /></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>✨ Gif2Sticker</h3>
+<p>Turns GIFs, videos and photos into smooth WhatsApp stickers, right on your device.</p>
+<p><sub>Kotlin · Jetpack Compose</sub></p>
+<p><a href="https://github.com/rahilanw4r/gif2sticker/releases/latest"><img src="https://img.shields.io/badge/Download-2E9E6B?style=flat-square&logo=android&logoColor=white" alt="Download ✨ Gif2Sticker" /></a> <a href="https://github.com/rahilanw4r/gif2sticker"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="✨ Gif2Sticker source code" /></a> <a href="https://github.com/rahilanw4r/gif2sticker/stargazers"><img src="https://img.shields.io/github/stars/rahilanw4r/gif2sticker?style=flat-square&color=E0B861" alt="✨ Gif2Sticker stars" /></a></p>
+</td>
+</tr>
+</table>
+
+## 🧩 More projects
 
 | Project | What it does |
 | --- | --- |
-| [**Hidaya**](https://github.com/rahilanw4r/hidaya) | Calm, offline-first Islamic worship companion for Android |
-| [**CloudFiles**](https://github.com/rahilanw4r/cloudfiles) | Encrypted file storage in your own private Telegram channel |
-| [**Pocket IDE**](https://github.com/rahilanw4r/pocket-ide) | A development environment that runs on your Android phone |
-| [**Gif2Sticker**](https://github.com/rahilanw4r/gif2sticker) | Turn GIFs, videos and photos into WhatsApp stickers |
+| [**DebtNote**](https://github.com/rahilanw4r/debtnote) | Offline, encrypted ledger for money borrowed and lent |
+| [**NerdTube**](https://github.com/rahilanw4r/nerdtube) | Long-form talks, lectures and documentaries, without Shorts |
+| [**ByeClaude**](https://github.com/rahilanw4r/byeclaude) | CLI that removes Claude attribution from Git history ([PyPI](https://pypi.org/project/byeclaude/)) |
+| [**PigeonFly Bot**](https://github.com/rahilanw4r/pigeonflybot) | Anonymous one-to-one chats on Telegram |
+| [**Media Downloader Bot**](https://github.com/rahilanw4r/universal-media-downloader-bot) | Telegram bot for saving video and audio |
 
-**Also:** [DebtNote](https://github.com/rahilanw4r/debtnote) · [NerdTube](https://github.com/rahilanw4r/nerdtube) · [ByeClaude](https://github.com/rahilanw4r/byeclaude) · [Momo](https://github.com/rahilanw4r/momo) (in development)
+## 🧰 Tech stack
 
----
+<div align="center">
 
-## Tech Stack
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,java,ts,js,python&perline=8" alt="kotlin, androidstudio, flutter, dart, java, ts, js, python" />
 
-<details open>
-<summary><b>Android</b></summary>
-<br>
+<img src="https://skillicons.dev/icons?i=nodejs,nextjs,react,html,css,cloudflare,githubactions,linux&perline=8" alt="nodejs, nextjs, react, html, css, cloudflare, githubactions, linux" />
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+</div>
 
-</details>
+## 📊 GitHub at a glance
 
-<details open>
-<summary><b>Frontend</b></summary>
-<br>
+<div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="assets/stats.svg" width="100%" alt="GitHub statistics and most used languages" />
 
-Semantic HTML, modern CSS (Flexbox, Grid), responsive mobile-first layouts, and ES6+ JavaScript with browser APIs.
+<sub>Generated in this repository and refreshed daily.</sub>
 
-</details>
+<br /><br />
 
-<details open>
-<summary><b>Backend, Bots & Automation</b></summary>
-<br>
+<a href="https://github.com/rahilanw4r?tab=repositories"><img src="https://img.shields.io/badge/Explore_all_repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![Chrome](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
-
-Node.js and Python for scripting and automation, event-driven Telegram bots, and Manifest V3 extensions with content scripts and background logic.
-
-</details>
-
-<details open>
-<summary><b>Tools & Environment</b></summary>
-<br>
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white)
-
-</details>
-
----
-
-## Let's Connect
-
-Open to collaborations on Android apps, bots and developer tools.
-
-- [LinkedIn](https://www.linkedin.com/in/rahilanw4r)
-- [X (Twitter)](https://x.com/rahilanw4r)
-- [All my repositories](https://github.com/rahilanw4r?tab=repositories)
+</div>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0f3b36"/></linearGradient></defs>
+<rect width="1200" height="320" rx="24" fill="url(#g)"/>
+<g fill="none" stroke="#3ddc97" stroke-opacity=".18" stroke-width="2"><circle cx="1050" cy="70" r="90"/><circle cx="1050" cy="70" r="150"/><circle cx="1050" cy="70" r="210"/></g>
+<text x="70" y="120" font-size="30" fill="#3ddc97">Hi, I'm</text>
+<text x="66" y="200" font-size="80" font-weight="700" fill="#f4f7f5">Rahil Anwar</text>
+<text x="70" y="255" font-size="32" fill="#b8c7c2">Android Developer  ·  Privacy-minded apps  ·  Developer tools</text>
+</svg>
