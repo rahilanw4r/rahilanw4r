@@ -18,8 +18,8 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Commit if changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Rahil Anwar"
+          git config user.email "rahilanw4r@gmail.com"
           git add assets/stats.svg
           git diff --cached --quiet || git commit -m "chore: refresh profile stats"
           git push
