@@ -2,9 +2,9 @@
 
 # Hi, I'm Rahil Anwar
 
-### Full Stack Web Developer · Telegram Bot Builder · Chrome Extension Developer
+### Android Developer · Telegram Bot Builder · Developer Tools
 
-I build practical, automation-focused tools: web apps, Telegram bots and browser extensions that solve real problems.
+I build practical, privacy-minded apps and tools: Android apps, Telegram bots and developer utilities.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rahilanw4r-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahilanw4r)
 [![X](https://img.shields.io/badge/X-@rahilanw4r-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/rahilanw4r)
@@ -14,15 +14,30 @@ I build practical, automation-focused tools: web apps, Telegram bots and browser
 
 ---
 
-## What I Work On
+## Featured Projects
 
-- **Web applications** with responsive, production-ready UI
-- **Telegram bots** for automation, moderation and utilities
-- **Chrome extensions** (Manifest V3) that streamline repetitive workflows
+| Project | What it does |
+| --- | --- |
+| [**Hidaya**](https://github.com/rahilanw4r/hidaya) | Calm, offline-first Islamic worship companion for Android |
+| [**CloudFiles**](https://github.com/rahilanw4r/cloudfiles) | Encrypted file storage in your own private Telegram channel |
+| [**Pocket IDE**](https://github.com/rahilanw4r/pocket-ide) | A development environment that runs on your Android phone |
+| [**Gif2Sticker**](https://github.com/rahilanw4r/gif2sticker) | Turn GIFs, videos and photos into WhatsApp stickers |
+
+**Also:** [DebtNote](https://github.com/rahilanw4r/debtnote) · [NerdTube](https://github.com/rahilanw4r/nerdtube) · [ByeClaude](https://github.com/rahilanw4r/byeclaude) · [Momo](https://github.com/rahilanw4r/momo) (in development)
 
 ---
 
 ## Tech Stack
+
+<details open>
+<summary><b>Android</b></summary>
+<br>
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+</details>
 
 <details open>
 <summary><b>Frontend</b></summary>
@@ -62,22 +77,9 @@ Node.js and Python for scripting and automation, event-driven Telegram bots, and
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="170" alt="Rahil's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rahilanw4r&show_icons=true&theme=github_dark&hide_border=true" />
-<img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahilanw4r&layout=compact&theme=github_dark&hide_border=true" />
-
-<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=rahilanw4r&theme=github-dark&hide_border=true" />
-
-</div>
-
----
-
 ## Let's Connect
 
-Open to collaborations on bots, extensions and web tools.
+Open to collaborations on Android apps, bots and developer tools.
 
 - [LinkedIn](https://www.linkedin.com/in/rahilanw4r)
 - [X (Twitter)](https://x.com/rahilanw4r)
